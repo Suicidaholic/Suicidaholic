@@ -1,4 +1,6 @@
-<p align="center"> ![Visitors](https://api.visitorbadge.io/api/visitors?path=Suicidaholic&label=No%20Longer%20Human&labelColor=%23452f2a&countColor=%239e7f71&style=flat&labelStyle=none) </p>
+
+# <p align="center"> <a href="https://api.visitorbadge.io/api/visitors?path=Suicidaholic&label=No%20Longer%20Human&labelColor=%23452f2a&countColor=%239e7f71&style=flat&labelStyle=none" /></a>
+</p>
 
 <p align="center"> People who simp for PM Osamu Dazai, DNI. He's a minor, you freaks. </p>
 
