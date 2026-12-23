@@ -23,9 +23,7 @@
   <table>
     <tr>
       <td align="center" width="430">
-        assets/title.svg
-        <br><br>
-        assets/dazai.png
+        <img width="375" height="250" alt="zaii" src="https://64.media.tumblr.com/1684012e2ffd36c45a23e036cb427840/5963ef35a5c8b94f-70/s540x810/efc88558dcd22d762b8181392e108cc28e25be7d.gifv" /><br>
         <br><br>
         <b>RV / JIROU</b>
         <p>Writer · Artist · Cosplayer · Animator</p>
