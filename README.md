@@ -2,51 +2,20 @@
 </p>
 
 <div align="center">
-
 <table>
-  <tr>
-    <td align="center" width="350">
+<tr><td align="center" width="550">
+<sub>✦ 人間失格 ✦</sub><br><br>
+<img width="360" height="367" alt="zaii" src="https://github.com/user-attachments/assets/318fad33-806f-4b32-9108-610d1fbd0930" /><br>
 
-      <sub>✦ 人間失格 ✦</sub>
-
-      <br><br>
-
-      assets/dazai.gif
-
-      <h3>太宰 治</h3>
-
-      <i>「 a beautifully lost soul 」</i>
-
-      <br><br>
-
-      ───────────────
-
-      <br><br>
-
-      ♡ Greetings, · welcome to my little world!
-
-      <br><br>
-
-      ☕ coding · literature · daydreaming
-
-      <br><br>
-
-      <details>
-        <summary>♡ about me</summary>
-        <br>
-        ✧ name: Alxtus/Jirou <br>
-        ✧ interests: anime, art, cosplay, animating <br>
-        ✧ status: quietly existing.
-      </details>
-
-      <br>
-
-      <sub>✧ somewhere between chaos and poetry ✧</sub>
-
-    </td>
-  </tr>
+<h3>太宰 治</h3>
+<i>「 a beautifully lost soul 」</i><br><br>
+───────────────<br><br>
+♡ 𝖽𝗋𝖾𝖺𝗆 𝗈𝗇 · 𝚠𝚎𝚕𝚌𝚘𝚖𝚎 𝚝𝚘 𝚖𝚢 𝚕𝚒𝚝𝚝𝚕𝚎 𝚠𝚘𝚛𝚕𝚍!<br><br>
+☕ cosplay · arts/anim · daydreaming<br><br>
+<details><summary>♡ about me</summary><br>✧ name: Altxus/Jirou<br>✧ interests: anime, art, musics<br>✧ status: quietly existing. .</details><br>
+<sub>✧ somewhere between chaos and poetry ✧</sub>
+</td></tr>
 </table>
-
 </div>
 
 <p align="center"> QUICK INTRODUCTION </p>
