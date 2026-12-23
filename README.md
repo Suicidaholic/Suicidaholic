@@ -18,20 +18,34 @@
 </table>
 </div>
 
-<p align="center"> QUICK INTRODUCTION </p>
 
-<p align="center"> TAKE NOTE: Yes. I see myself as Dazai Osamu from BSD. Though, I'm fully aware of Dazai Osamu's darker past in BSD, when I say I 'IRL' him, I'm speaking to the chaotic humor, the haunting weight of his nihilism, and the fractured thoughts that mirror my own when I'm at my lowest—NOT HIS CRIMES, but the ache behind the smile that I understand too well. (just block if you don't want to deal with someone like me.) </p>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="430">
+        assets/title.svg
+        <br><br>
+        assets/dazai.png
+        <br><br>
+        <b>RV / JIROU</b>
+        <p>Writer · Artist · Cosplayer · Animator</p>
+        <details>
+          <summary>✦ THE PERSON BEHIND THE SMILE</summary>
+          <p>I relate to Dazai's chaotic humor,
+          nihilism, and emotional complexity,
+          not his harmful actions.</p>
+        </details>
+        <br>
+        <details>
+          <summary>✦ BEFORE YOU INTERACT</summary>
+          <p>Everyone is welcome, as long as
+          empathy and mutual respect are present.</p>
+        </details>
+      </td>
+    </tr>
+  </table>
+</div>
 
-<p align="center">
-<img src="https://i.pinimg.com/736x/6e/bb/f6/6ebbf685428d03a9a82f1766b06a6aae.jpg" width="250" />
-</p>
-
-<p align="center"> (For PONYTOWN PURPOSE) </p>
-
-<p align="center"> Call me RV, Jirou or whatever nickname you can create to call me (very much appreciated!) </p>
-<p align="center"> I write, I draw, I cosplay, and I animate! </p>
-<p align="center"> I'm weird, not to the point that I make people uncomfortable. My humor is very random at all times, cracking jokes almost out of nowhere (mostly taken influence from jay - kubzscouts) Please DO TELL so we can settle it. </p>
-<p align="center"> Anyone can INT unless you're in the BASIC DNI CRITERIA especially people who have no sense of empathy and respect. </p>
 
 <p align="center">
 <img src="https://i.pinimg.com/736x/fa/13/f3/fa13f3d477e9231c1b0a8b6ab5245806.jpg"width="400" />
