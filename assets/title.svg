@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="90" viewBox="0 0 500 90">
+  <text x="250" y="30"
+        text-anchor="middle"
+        fill="#D68D9D"
+        font-family="Georgia, serif"
+        font-size="24">
+    FILE 001 : RV
+  </text>
+  <text x="250" y="60"
+        text-anchor="middle"
+        fill="#E8C78C"
+        font-family="Georgia, serif"
+        font-size="14">
+    A LITTLE CHAOS, A LITTLE POETRY
+  </text>
+</svg>
