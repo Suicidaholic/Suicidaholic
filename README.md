@@ -1,6 +1,11 @@
 # <p align="center"> <a href="https://visitorbadge.io/status?path=Suicidaholic"><img src="https://api.visitorbadge.io/api/visitors?path=Suicidaholic&label=No%20Longer%20Human&labelColor=%23452f2a&countColor=%239e7f71&style=flat&labelStyle=none" /></a>
 </p>
 
+<br>
+
+<p align="center"> <img width="600" height="60" alt="zaii" src="https://64.media.tumblr.com/21c0542ef52c9f43384a4bb9fe2a823a/34857f8941896e35-4c/s1280x1920/d5139024fbf95941ac907ba197e7a59954dcd3e4.pnj" /p><br>
+
+<p align="center"> <img width="500" height="200" alt="zaii" src="https://64.media.tumblr.com/3968b34fdfd29773c8c933c15f5a73fd/34857f8941896e35-32/s1280x1920/9e190dba650c137c59eaae359bf2bbdacd954915.jpg" /p> <br> 
 
 <div align="center">
 
