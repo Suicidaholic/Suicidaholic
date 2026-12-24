@@ -20,7 +20,7 @@
 
 <details>
   <summary>
-    <img src="assets/personal.svg"
+    <img src="assets/assets/assets/personal.svg"
          width="220"
          alt="01. Personal Record">
   </summary>
