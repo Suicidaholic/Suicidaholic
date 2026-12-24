@@ -27,7 +27,7 @@
 <tr>
 <td align="center" width="420">
 
-<img src="assets/dazai-text.svg" width="390"
+<img src="assets/assets/dazai-text.svg" width="390"
      alt="Dazai-themed profile introduction">
 
 <br>
