@@ -17,6 +17,19 @@
 
 <br><br>
 
+
+<details>
+  <summary>
+    <img src="assets/personal.svg"
+         width="220"
+         alt="01. Personal Record">
+  </summary>
+
+  <p>Call me RV or Jirou!</p>
+</details>
+
+
+
 <details>
 <summary>✦ 01. PERSONAL RECORD</summary>
 <br>
