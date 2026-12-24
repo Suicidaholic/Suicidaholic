@@ -19,6 +19,83 @@
 </div>
 
 
+
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="420">
+
+<img src="assets/dazai-text.svg" width="390"
+     alt="Dazai-themed profile introduction">
+
+<br>
+
+<img src="assets/dazai.gif" width="270"
+     alt="Dazai Osamu">
+
+<br><br>
+
+<details>
+<summary>✦ 01. PERSONAL RECORD</summary>
+<br>
+
+Call me RV, Jirou, or any nickname
+you'd like to give me!
+
+<br><br>
+
+I write, draw, cosplay, and animate.
+
+</details>
+
+<br>
+
+<details>
+<summary>✦ 02. NO LONGER HUMAN</summary>
+<br>
+
+I relate to Dazai Osamu's chaotic
+humor, nihilism, and the emotional
+weight behind his smile.
+
+<br><br>
+
+I do not condone his harmful actions.
+
+</details>
+
+<br>
+
+<details>
+<summary>✦ 03. BEFORE YOU INTERACT</summary>
+<br>
+
+Anyone is welcome to interact!
+
+<br><br>
+
+Please respect my boundaries,
+and tell me if my humor
+makes you uncomfortable.
+
+</details>
+
+<br>
+
+<img src="assets/divider.svg" width="300"
+     alt="Decorative divider">
+
+</td>
+</tr>
+</table>
+
+</div>
+
+
+
+
 <div align="center">
   <table>
     <tr>
