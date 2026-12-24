@@ -45,6 +45,21 @@ weight behind his smile.</p>
 I do not condone his harmful actions.
 </details>
 
+<details>
+  <summary>
+    <img src="assets/personal.svg"
+         width="220"
+         alt="✦ 03. Before You Interact">
+  </summary>
+
+  <p>Anyone is welcome to interact! </p>
+
+<br><br>
+
+<p> Please respect my boundaries,
+and tell me if my humor
+makes you uncomfortable. </p>
+</details>
 
 
 
