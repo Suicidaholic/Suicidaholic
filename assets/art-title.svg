@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="390" height="85"
+     viewBox="0 0 390 85">
+
+  <rect width="390" height="85"
+        rx="10" fill="#101116"/>
+
+  <text x="195" y="35"
+        fill="#D6A1AC"
+        font-family="Georgia, serif"
+        font-size="23"
+        text-anchor="middle">
+    FILE 002 : ARTWORKS
+  </text>
+
+  <text x="195" y="62"
+        fill="#B69A70"
+        font-family="Georgia, serif"
+        font-size="12"
+        text-anchor="middle">
+    THE ARTIST'S PRIVATE ARCHIVE
+  </text>
+</svg>
