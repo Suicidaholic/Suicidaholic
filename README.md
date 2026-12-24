@@ -31,7 +31,7 @@
 
 <details>
   <summary>
-    <img src="assets/personal.svg"
+    <img src="assets/assets/assets/assets/human.svg"
          width="220"
          alt="✦ 02. No Longer Human">
   </summary>
