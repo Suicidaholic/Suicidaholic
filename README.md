@@ -22,44 +22,35 @@
   <summary>
     <img src="assets/assets/assets/personal.svg"
          width="220"
-         alt="01. Personal Record">
+         alt="✦ 01. Personal Record">
   </summary>
 
   <p>Call me RV or Jirou!</p>
 </details>
 
 
-
 <details>
-<summary>✦ 01. PERSONAL RECORD</summary>
-<br>
+  <summary>
+    <img src="assets/personal.svg"
+         width="220"
+         alt="✦ 02. No Longer Human">
+  </summary>
 
-Call me RV, Jirou, or any nickname
-you'd like to give me!
-
-<br><br>
-
-I write, draw, cosplay, and animate.
-
-</details>
-
-<br>
-
-<details>
-<summary>✦ 02. NO LONGER HUMAN</summary>
-<br>
-
-I relate to Dazai Osamu's chaotic
+  <p>I relate to Dazai Osamu's chaotic
 humor, nihilism, and the emotional
-weight behind his smile.
+weight behind his smile.</p>
 
 <br><br>
 
 I do not condone his harmful actions.
-
 </details>
 
-<br>
+
+
+
+
+
+
 
 <details>
 <summary>✦ 03. BEFORE YOU INTERACT</summary>
