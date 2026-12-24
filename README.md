@@ -5,7 +5,7 @@
 <table>
 <tr><td align="center" width="550">
 <sub>✦ 人間失格 ✦</sub><br><br>
-<img width="360" height="367" alt="zaii" src="https://github.com/user-attachments/assets/318fad33-806f-4b32-9108-610d1fbd0930" /><br>
+
 
 <h3>太宰 治</h3>
 <i>「 a beautifully lost soul 」</i><br><br>
@@ -32,8 +32,7 @@
 
 <br>
 
-<img src="assets/dazai.gif" width="270"
-     alt="Dazai Osamu">
+<img width="330" height="270" alt="zaii" src="https://github.com/user-attachments/assets/318fad33-806f-4b32-9108-610d1fbd0930" /><br>
 
 <br><br>
 
