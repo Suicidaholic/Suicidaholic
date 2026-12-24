@@ -1,16 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="90" viewBox="0 0 500 90">
-  <text x="250" y="30"
-        text-anchor="middle"
-        fill="#D68D9D"
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="390" height="205"
+     viewBox="0 0 390 205">
+
+  <rect width="390" height="205"
+        rx="12" fill="#101116"/>
+
+  <text x="195" y="35"
+        fill="#D6A1AC"
+        font-size="23"
         font-family="Georgia, serif"
-        font-size="24">
+        text-anchor="middle">
     FILE 001 : RV
   </text>
-  <text x="250" y="60"
-        text-anchor="middle"
-        fill="#E8C78C"
-        font-family="Georgia, serif"
-        font-size="14">
-    A LITTLE CHAOS, A LITTLE POETRY
+
+  <text x="195" y="65"
+        fill="#B69A70"
+        font-size="13"
+        text-anchor="middle">
+    THE PERSON BEHIND THE SMILE
+  </text>
+
+  <path d="M75 83 H315"
+        stroke="#661F35"
+        stroke-width="2"/>
+
+  <text x="195" y="113"
+        fill="#E5DCD6"
+        font-size="14"
+        text-anchor="middle">
+    RV / JIROU
+  </text>
+
+  <text x="195" y="143"
+        fill="#A64A63"
+        font-size="12"
+        text-anchor="middle">
+    writer · artist · cosplayer · animator
+  </text>
+
+  <text x="195" y="180"
+        fill="#B69A70"
+        font-size="12"
+        font-style="italic"
+        text-anchor="middle">
+    a little chaos, a little poetry
   </text>
 </svg>
