@@ -47,7 +47,7 @@ I do not condone his harmful actions.
 
 <details>
   <summary>
-    <img src="assets/personal.svg"
+    <img src="assets/assets/assets/assets/assets/interact.svg"
          width="220"
          alt="✦ 03. Before You Interact">
   </summary>
@@ -63,23 +63,6 @@ makes you uncomfortable. </p>
 
 
 
-
-
-
-
-<details>
-<summary>✦ 03. BEFORE YOU INTERACT</summary>
-<br>
-
-Anyone is welcome to interact!
-
-<br><br>
-
-Please respect my boundaries,
-and tell me if my humor
-makes you uncomfortable.
-
-</details>
 
 <br>
 
