@@ -11,7 +11,7 @@
 
 <table>
 <tr>
-<td align="center" width="420">
+<td align="center" width="500">
 
 <img src="assets/assets/dazai-text.svg" width="390"
      alt="Dazai-themed profile introduction">
@@ -86,7 +86,7 @@ makes you uncomfortable. </p>
 
 <table>
 <tr>
-<td align="center" width="460">
+<td align="center" width="500">
 
 <img src="assets/art-title.svg"
      width="390"
